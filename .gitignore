@@ -1,0 +1,7 @@
+build/
+*.o
+*.swp
+.DS_Store
+__pycache__/
+*.egg-info/
+output/
